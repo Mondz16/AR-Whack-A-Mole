@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0949d219dda4ba58e2470a7d58fba54, type: 3}
+  m_Name: GameSettingSO
+  m_EditorClassIdentifier: Assembly-CSharp::Valari.WhackAMole.SO.GameSetting
+  rows: 4
+  columns: 3
+  cellRadius: 0.35
+  gap: 0
+  moleCount: 1
+  minSpawnInterval: 0.25
+  maxSpawnInterval: 0.5
+  moleDownOffsetY: -0.75
+  moleUpOffsetY: 0.25
+  moleVisibleDuration: 2
+  moleRiseSpeed: 0.5
+  moleFallSpeed: 0.5
+  baseScorePerMole: 10
+  multiplierDuration: 2
+  multiplierIncrease: 0.1
+  maxMultiplier: 5
+  maxLifeline: 100
+  lifelineDrainRate: 10
+  lifelineGainPerMole: 20
+  minLifeline: 0
+  bombSpawnChance: 0.2
+  bombScorePenalty: -20
+  bombLifelinePenalty: -30
+  difficultyTimeInterval: 30
+  maxDifficultyLevel: 10
+  difficultyDecreaseThreshold: 0.3
+  moleCountIncreasePerLevel: 1
+  maxMoleCount: 5
+  spawnIntervalDecreasePerLevel: 0.1
+  minSpawnIntervalLimit: 0.1
+  moleVisibleDurationDecreasePerLevel: 0.1
+  minMoleVisibleDuration: 0.2
+  moleSpeedIncreasePerLevel: 0.2
+  bombSpawnChanceIncreasePerLevel: 0.05
+  maxBombSpawnChance: 0.6
+  scoreMultiplierPerLevel: 0.2
+  lifelineDrainIncreasePerLevel: 3
+  lifelineGainIncreasePerLevel: 5
